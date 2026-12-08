@@ -228,6 +228,9 @@ factoriadeficcion,cuadrado,factoriadeficcion_cuadrado.jpg,JPEG,.jpg,1440,1440,23
 factoriadeficcion,horizontal,factoriadeficcion_horizontal.jpg,JPEG,.jpg,1920,1279,24910,24.3,1.501,YCbCr
 factoriadeficcion,logo,factoriadeficcion_logo.png,PNG,.png,512,512,26165,25.6,1.000,RGBA
 factoriadeficcion,redondo,factoriadeficcion_redondo.png,PNG,.png,512,512,33531,32.7,1.000,RGBA
+flooxer,cuadrado,canal_flooxer_cuadrado.jpg,JPEG,.jpg,512,512,18399,18.0,1.000,YCbCr
+flooxer,horizontal,canal_flooxer_horizontal.jpg,JPEG,.jpg,1920,1279,60976,59.5,1.501,YCbCr
+flooxer,logo,canal_flooxer_logo.png,PNG,.png,512,512,44619,43.6,1.000,RGBA
 france24esp,cuadrado,france24esp_cuadrado.jpg,JPEG,.jpg,1440,1440,84630,82.6,1.000,YCbCr
 france24esp,horizontal,france24esp_horizontal.jpg,JPEG,.jpg,1920,1279,79392,77.5,1.501,YCbCr
 france24esp,logo,france24esp_logo.png,PNG,.png,512,512,144269,140.9,1.000,RGBA
