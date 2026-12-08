@@ -179,9 +179,9 @@ clan,horizontal,clan_horizontal.jpg,JPEG,.jpg,1920,1279,37164,36.3,1.501,YCbCr
 clan,horizontal2,clan_horizontal2.jpg,JPEG,.jpg,1920,1280,32401,31.6,1.500,YCbCr
 clan,logo,clan_logo.png,PNG,.png,512,512,36903,36.0,1.000,RGBA
 clan,logo2,clan_logo2.png,PNG,.png,512,512,26839,26.2,1.000,RGBA
-clasicos_atresplayer,cuadrado,clasicos_atresplayer_cuadrado.jpg,JPEG,.jpg,1440,1440,127438,124.5,1.000,YCbCr
-clasicos_atresplayer,horizontal,clasicos_atresplayer_horizontal.jpg,JPEG,.jpg,1920,1279,144554,141.2,1.501,YCbCr
-clasicos_atresplayer,logo,clasicos_atresplayer_logo.png,PNG,.png,512,512,62127,60.7,1.000,RGBA
+clasicos_atresplayer,cuadrado,clasicos_cuadrado.jpg,JPEG,.jpg,1440,1440,127438,124.5,1.000,YCbCr
+clasicos_atresplayer,horizontal,clasicos_horizontal.jpg,JPEG,.jpg,1920,1279,144554,141.2,1.501,YCbCr
+clasicos_atresplayer,logo,clasicos_logo.png,PNG,.png,512,512,62127,60.7,1.000,RGBA
 cnnesp,cuadrado,cnnesp_cuadrado.jpg,JPEG,.jpg,1440,1440,63410,61.9,1.000,YCbCr
 cnnesp,horizontal,cnnesp_horizontal.jpg,JPEG,.jpg,1920,1279,60359,58.9,1.501,YCbCr
 cnnesp,logo,cnnesp_logo.png,PNG,.png,512,512,80264,78.4,1.000,RGBA
@@ -745,9 +745,9 @@ clan,cuadrado,clan_cuadrado2.jpg,JPEG,.jpg,1440,1440,34084,33.3,1.0,RGB
 clan,cuadrado,clan_horizontal2.jpg,JPEG,.jpg,1920,1280,32401,31.6,1.5,RGB
 clan,cuadrado,clan_logo.png,PNG,.png,512,512,36903,36.0,1.0,RGBA
 clan,cuadrado,clan_logo2.png,PNG,.png,512,512,26839,26.2,1.0,RGBA
-clasicos,atresplayer,clasicos_atresplayer_cuadrado.jpg,JPEG,.jpg,1440,1440,127438,124.5,1.0,RGB
-clasicos,atresplayer,clasicos_atresplayer_horizontal.jpg,JPEG,.jpg,1920,1279,144554,141.2,1.501,RGB
-clasicos,atresplayer,clasicos_atresplayer_logo.png,PNG,.png,512,512,62127,60.7,1.0,RGBA
+clasicos,atresplayer,clasicos_cuadrado.jpg,JPEG,.jpg,1440,1440,127438,124.5,1.0,RGB
+clasicos,atresplayer,clasicos_horizontal.jpg,JPEG,.jpg,1920,1279,144554,141.2,1.501,RGB
+clasicos,atresplayer,clasicos_logo.png,PNG,.png,512,512,62127,60.7,1.0,RGBA
 cnnesp,cnnesp,cnnesp_cuadrado.jpg,JPEG,.jpg,1440,1440,63410,61.9,1.0,RGB
 cnnesp,cnnesp,cnnesp_horizontal.jpg,JPEG,.jpg,1920,1279,60359,58.9,1.501,RGB
 cnnesp,cuadrado,cnnesp_logo.png,PNG,.png,512,512,80264,78.4,1.0,RGBA
